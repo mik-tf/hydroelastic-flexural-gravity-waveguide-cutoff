@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "5f158a635e412c6fe36e7b266877a593a00c8f1c84d47c8f3a6e0296d6a2685d",
+  "lines": 201,
+  "theorems": [
+    "HydroelasticWaveguide.wet_symbol_identities",
+    "HydroelasticWaveguide.wet_symbol_bounds",
+    "HydroelasticWaveguide.wet_residual_identity",
+    "HydroelasticWaveguide.wet_lower",
+    "HydroelasticWaveguide.wet_lower_ellipticity",
+    "HydroelasticWaveguide.wet_upper_moment",
+    "HydroelasticWaveguide.h_sub_D_pos"
+  ],
+  "modules": [
+    "HydroelasticWaveguide"
+  ],
+  "axioms": {
+    "HydroelasticWaveguide.wet_symbol_identities": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HydroelasticWaveguide.wet_symbol_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HydroelasticWaveguide.wet_residual_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HydroelasticWaveguide.wet_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HydroelasticWaveguide.wet_lower_ellipticity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HydroelasticWaveguide.wet_upper_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HydroelasticWaveguide.h_sub_D_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

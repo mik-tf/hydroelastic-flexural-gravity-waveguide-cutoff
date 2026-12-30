@@ -1,0 +1,5 @@
+name = "HydroelasticWaveguide"
+defaultTargets = ["HydroelasticWaveguide"]
+
+[[lean_lib]]
+name = "HydroelasticWaveguide"

@@ -1,0 +1,22 @@
+=== CASE: control_valid_bracket (expected=PASS, actual=PASS) ===
+  alpha=1/100, p=0, z_lo=829/5, z_hi=166
+  Bernstein coeffs (deg 5, binom weights 1,5,10,10,5,1):
+    b_0 = 1873/2500
+    b_1 = 21287531/31250000
+    b_2 = 3948029319/6250000000
+    b_3 = 11404677651/19531250000
+    b_4 = 40767904461/78125000000
+    b_5 = 839795191/1953125000
+  min b_k = 839795191/1953125000
+  1000-slab binary64 interval inf P_spec([0,1]) >= 0x1.b8451aaf6a62cp-2
+  A_min = 595299/1000000, B_min = 1011627871/2500000
+  Q_up3[g](z_hi) exact = -2733026518184861/22819427490234375
+  Q_up3[g](z_hi) binary64 interval = [-0x1.ea915c232a65ep-4, -0x1.ea915c23244d6p-4]
+
+=== PAIRED CONTROL + 5 SINGLE-MUTATION SABOTAGE TESTS ===
+  [selftest] sabotage_1_z_lo_too_high         -> expected=FAIL, actual=FAIL (bern_min=-110517347/19531250, Q_up=-2733026518184861/22819427490234375)
+  [selftest] sabotage_2_z_hi_too_low          -> expected=FAIL, actual=FAIL (bern_min=839795191/1953125000, Q_up=286823978479373/186108398437500)
+  [selftest] sabotage_3_drop_const_term       -> expected=FAIL, actual=FAIL (bern_min=-623486059/1953125000, Q_up=-2733026518184861/22819427490234375)
+  [selftest] sabotage_4_poisson_p_0_7         -> expected=FAIL, actual=FAIL (bern_min=-805780144087/156250000000, Q_up=-1718576559511776781/877670288085937500)
+  [selftest] sabotage_5_no_upward_rounding    -> expected=FAIL, actual=FAIL (bern_min=839795191/1953125000, Q_up=-2733026518184861/22819427490234375)
+  All 1 control + 5 sabotage tests matched expected pass/fail outcomes.

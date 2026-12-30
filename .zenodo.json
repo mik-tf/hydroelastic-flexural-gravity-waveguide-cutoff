@@ -1,0 +1,33 @@
+{
+  "title": "Universal even trapping, nonlocal-to-local symbol sandwich, two-term odd-mode cutoff law, and certified shallow-lead bracket for a smoothly thinned floating Kirchhoff-Love ice sheet over deep water",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/hydroelastic-flexural-gravity-waveguide-cutoff",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "For an infinite floating Kirchhoff-Love elastic ice sheet with smooth lead thickness h(x) = 1 - alpha sech^2(x) (0 < alpha < 1), flexural rigidity D = h^3, Poisson parameter p = 1 - nu in [0, 2], gravity G >= 0, and transverse wavenumber k > 0 (z = k^2) coupled to 2D deep water via the nonlocal Dirichlet-to-Neumann inertia K_z^{-1} = (-d_x^2 + z)^{-1/2}, we establish three main results. First, conjugating by K_z^{1/2} proves essential spectrum invariance in both parities, a wide trial proves universal even trapping for all alpha in (0, 1), k > 0, G >= 0, and p in [0, 2], and f(t) - t f'(t) <= 3t^2/8 proves strict ray monotonicity for D_min >= 3/8. Second, a nonlocal-to-local symbol sandwich and half-line factorization with g = tanh(x)*(1 + (28 - 18p)*alpha*sech^2(x)/25) prove uniformly for p in [0, 2] and bounded G >= 0 the two-term odd-mode cutoff law k_1^2(alpha, p, G) = 5/(3 alpha) - (11 + 24p)/15 + O(alpha) as alpha -> 0+. Third, at alpha = 1/100, p = 0, G = 0, degree-5 Bernstein positivity at z = 829/5 and exact moment evaluation at z = 166 certify 165.8 < k_1^2(1/100, 0, 0) < 166, verified in Lean 4 and zero-libm C99 interval arithmetic.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "hydroelastic waveguide",
+    "flexural-gravity waves",
+    "floating ice sheet",
+    "Dirichlet-to-Neumann operator",
+    "odd-mode cutoff",
+    "Bernstein polynomial",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

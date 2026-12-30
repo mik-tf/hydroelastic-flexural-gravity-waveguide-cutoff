@@ -1,0 +1,6 @@
+b241530f7ff404a5616ed43800ccafd9acba03ae71f210a14c8c0f76aad1d135  ../code/hydroelastic_cert.c
+13e595c914aa5f481081bb6fa3c72a5e3805ab539d002ad76b3610efb623ef15  ../code/verify_hydroelastic.py
+e5f4dfca98cec488481ca492a2acf3bc351a7afe2dfb029d4b77f59b99d9f5b1  ../lean/HydroelasticWaveguide.lean
+5f158a635e412c6fe36e7b266877a593a00c8f1c84d47c8f3a6e0296d6a2685d  ../lean/Challenge.lean
+2daed4ff27607d951ddb0e5955b8f2fbac9cb7b4b9d3ccd9b564baa4866a3a2f  c99_cert_output.txt
+b9e4f9d79170d5ab0ad551d1aecc831df142a1082c51025db1d078ae16aa0b3f  python_verify.txt

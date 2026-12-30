@@ -1,0 +1,5 @@
+compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin
+FMA=0 (O0=0, O2=0)
+hwsqrt=0 (sqrtsd=0), x87_fp_ops=0, external_libm=none
+-O0 == -O2 == UBSan byte-identical SHA-256: 2daed4ff27607d951ddb0e5955b8f2fbac9cb7b4b9d3ccd9b564baa4866a3a2f

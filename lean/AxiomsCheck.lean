@@ -1,0 +1,9 @@
+import HydroelasticWaveguide
+
+#print axioms HydroelasticWaveguide.wet_symbol_bounds
+#print axioms HydroelasticWaveguide.wet_symbol_identities
+#print axioms HydroelasticWaveguide.wet_residual_identity
+#print axioms HydroelasticWaveguide.wet_lower
+#print axioms HydroelasticWaveguide.wet_lower_ellipticity
+#print axioms HydroelasticWaveguide.wet_upper_moment
+#print axioms HydroelasticWaveguide.h_sub_D_pos

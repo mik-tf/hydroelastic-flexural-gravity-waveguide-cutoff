@@ -1,0 +1,31 @@
+=== 1. SymPy Symbolic Verification ===
+  wet_symbol_bounds margins verified identically.
+  Lg = y * S * P(a, p, z, S) verified identically (deg in S = 5 ).
+  a^2 * P vanishes at a^0, a^1, a^2; a^3 coeff = F(p,S) - 5*h_s verified.
+  Exact Bernstein bound max |F(p, S)| on [0,2]x[0,1] = 11296/225 = 50.204444
+  Exact Bernstein coeffs match; min b_k = 839795191/1953125000 (0.429975137792 > 0).
+  Exact Q_up3[g](166) = -2733026518184861/22819427490234375 (-0.119767532264 < 0).
+  50-digit working precision mpmath quad Q_up3[g](166) on [0,30] = -0.119767532264096714 (err=1.413e-23, ~22 digits agreement).
+
+=== 2. Pure-NumPy Spectral Verification ===
+  p=0.0, alpha=0.10, G=0.0: z1=15.884046, z1 - 5/(3a)=-0.782621 (limit -0.733333, resid=-0.049287)
+  p=0.0, alpha=0.05, G=0.0: z1=32.574980, z1 - 5/(3a)=-0.758354 (limit -0.733333, resid=-0.025020)
+  p=0.0, alpha=0.02, G=0.0: z1=82.589864, z1 - 5/(3a)=-0.743469 (limit -0.733333, resid=-0.010136)
+  p=0.0, alpha=0.01, G=0.0: z1=165.928241, z1 - 5/(3a)=-0.738426 (limit -0.733333, resid=-0.005093)
+  p=0.7, alpha=0.10, G=0.0: z1=14.909116, z1 - 5/(3a)=-1.757550 (limit -1.853333, resid=+0.095783)
+  p=0.7, alpha=0.05, G=0.0: z1=31.527871, z1 - 5/(3a)=-1.805462 (limit -1.853333, resid=+0.047871)
+  p=0.7, alpha=0.02, G=0.0: z1=81.499119, z1 - 5/(3a)=-1.834215 (limit -1.853333, resid=+0.019119)
+  p=0.7, alpha=0.01, G=0.0: z1=164.822885, z1 - 5/(3a)=-1.843781 (limit -1.853333, resid=+0.009552)
+  p=1.3, alpha=0.10, G=0.0: z1=14.050985, z1 - 5/(3a)=-2.615682 (limit -2.813333, resid=+0.197652)
+  p=1.3, alpha=0.05, G=0.0: z1=30.618955, z1 - 5/(3a)=-2.714379 (limit -2.813333, resid=+0.098955)
+  p=1.3, alpha=0.02, G=0.0: z1=80.559598, z1 - 5/(3a)=-2.773736 (limit -2.813333, resid=+0.039598)
+  p=1.3, alpha=0.01, G=0.0: z1=163.873134, z1 - 5/(3a)=-2.793533 (limit -2.813333, resid=+0.019801)
+  Refinement check (a=0.10,p=0.0): (100,360)=15.884046, (120,440)=15.884046, diff<5e-9: PASS
+  Refinement check (a=0.01,p=0.0): (100,360)=165.928241, (120,440)=165.928241, diff<5e-9: PASS
+  Refinement check (a=0.10,p=1.3): (100,360)=14.050985, (120,440)=14.050985, diff<5e-9: PASS
+  p=0.0, alpha=0.01, G=0.0: z1=165.928241
+  p=0.0, alpha=0.01, G=1.0: z1=165.929450
+  p=0.0, alpha=0.01, G=5.0: z1=165.934289
+  All 12 even-mode tests strictly below omega_ess^2 (ratio < 1.0).
+
+ALL PURE-PYTHON VERIFICATIONS PASSED!

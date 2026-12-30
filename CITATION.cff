@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Universal even trapping, nonlocal-to-local symbol sandwich, two-term odd-mode cutoff law, and certified shallow-lead bracket for a smoothly thinned floating Kirchhoff-Love ice sheet over deep water"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/hydroelastic-flexural-gravity-waveguide-cutoff"
+license: CC-BY-4.0
+keywords:
+  - hydroelastic waveguide
+  - flexural-gravity waves
+  - floating ice sheet
+  - Dirichlet-to-Neumann operator
+  - odd-mode cutoff
+  - Bernstein polynomial
+  - interval arithmetic
+  - Lean 4
