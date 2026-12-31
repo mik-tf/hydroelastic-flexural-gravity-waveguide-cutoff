@@ -2,9 +2,11 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
 
-(DOI to be added)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822973.svg)](https://doi.org/10.5281/zenodo.25822973)
+
+(DOI: [10.5281/zenodo.25822973](https://doi.org/10.5281/zenodo.25822973))
 
 Spectral analysis and formal rational certification of trapped flexural-gravity waveguide modes in an infinite floating Kirchhoff-Love elastic ice sheet with smoothly thinned lead $h(x) = 1 - \alpha \mathrm{sech}^2 x$ ($\alpha \in (0, 1)$), flexural rigidity $D(x) = h(x)^3$, Poisson parameter $p = 1 - \nu \in [0, 2]$ ($-1 < \nu < 1/2$ physical isotropic range, $p = 0$ scalar limit), effective gravity $G \ge 0$, and longitudinal wavenumber $k > 0$ ($z = k^2$), coupled to the Fourier-reduced two-dimensional cross-sectional deep-water problem via the nonlocal Neumann-to-Dirichlet inertia $\mathcal{K}_z^{-1} = (-\partial_x^2 + z)^{-1/2}$ with essential spectrum edge $\omega_{\mathrm{ess}}^2 = (z^2 + G)\sqrt{z}$.
 

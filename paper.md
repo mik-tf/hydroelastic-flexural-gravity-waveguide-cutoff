@@ -2,7 +2,7 @@
 title: "Universal even trapping, nonlocal-to-local symbol sandwich, two-term odd-mode cutoff law, and certified shallow-lead bracket for a smoothly thinned floating Kirchhoff-Love ice sheet over deep water"
 author: "Michaël Perreault"
 description: "Universal even flexural-gravity trapping, shallow-groove ray monotonicity, nonlocal-to-local symbol sandwich, two-term odd-mode cutoff law 5/(3 alpha) - (11 + 24p)/15 + O(alpha), and certified rational bracket 165.8 below k_1^2(1/100, 0, 0) below 166 for a 2D floating Kirchhoff-Love elastic ice sheet over deep water."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15, 35P20, 74F10, 74K20, 76B15.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822973](https://doi.org/10.5281/zenodo.25822973). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -337,7 +337,7 @@ Two scope boundaries govern these results. First, the fluid-plate model neglects
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/hydroelastic-flexural-gravity-waveguide-cutoff; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/hydroelastic-flexural-gravity-waveguide-cutoff (DOI: 10.5281/zenodo.25822973).
 
 Verification rests on three independent layers supporting the analytic proofs in Sections 2 and 3: a standalone Lean 4.36.0 formalization of the rational algebraic identities and polynomial/moment inequalities (`lean/`), a deterministic zero-`libm` C99 directed-rounding interval and 128-bit exact-rational certifier (`code/hydroelastic_cert.c`), and a pure-Python verification suite (`code/verify_hydroelastic.py`, using SymPy, `fractions.Fraction`, `mpmath`, and NumPy without SciPy).
 

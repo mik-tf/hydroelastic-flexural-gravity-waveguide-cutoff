@@ -2,7 +2,7 @@
 title: "How a Smoothly Thinned Lead in a Floating Elastic Ice Sheet over Deep Water Traps Symmetric and Shallow-Lead Antisymmetric Waves"
 author: "Michaël Perreault"
 description: "A plain-language companion to universal even trapping, the nonlocal-to-local symbol sandwich, the two-term odd-mode cutoff law, and the certified shallow-lead rational bracket for a 2D floating elastic ice sheet."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -31,7 +31,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15, 35P20, 74F10, 74K20, 76B15.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822973](https://doi.org/10.5281/zenodo.25822973). Preprint. CC BY 4.0.*
 
 # Even versus odd waves in a floating ice lead {#sec.intro}
 
